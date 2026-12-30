@@ -1,3 +1,6 @@
+console.log("soy gay")
+
+
 const MEDALLAS_DB = [
     {
         id: "jibanyan",
@@ -40,3 +43,4 @@ const MEDALLAS_DB = [
         imagen: "https://placeholder.com"
     }
 ];
+

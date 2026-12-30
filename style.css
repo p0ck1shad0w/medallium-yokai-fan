@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #1a1d24;
+    color: #fff;
+    text-align: center;
+}
+
+header {
+    background: #c62828;
+    padding: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0,4);
+}
+
+h1 {
+    margin: 0 0 12px;
+    font-size: 1.5rem;
+}
+
+.controles {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #333;
+    color: #fff;
+}
+
+button.activo {
+    background: #ffca28;
+    color: #111;
+}
+
+button.btn-camara {
+    background: #0288d1;
+}
+
+#panel-escaner {
+    background: #262b36;
+    padding: 16px;
+    border-bottom: 2px solid #444;
+}
+
+#webcam-container canvas {
+    border-radius: 12px;
+    border: 3px solid #0288d1;
+}
+
+.oculto {
+    display: none;
+}
+
+.grid-medallium {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 12px;
+    padding: 16px;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.medalla-card {
+    background: #2b303b;
+    border-radius: 12px;
+    padding: 10px;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.15s;
+    border: 2px solid #444;
+}
+
+.medalla-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.medalla-card h3 {
+    margin: 6px 0 2px;
+    font-size: 0.95rem;
+}
+
+.medalla-card small {
+    font-size: 0.72rem;
+    color: #bbb;
+    display: block;
+}
+
+.badge {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    background: #111;
+    font-size: 0.65rem;
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+.faltante img {
+    filter: grayscale(100%) opacity(0.35);
+}
+
+.obtenida {
+    border-color: #ffca28; background: #383324;
+}
